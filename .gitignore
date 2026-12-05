@@ -1,0 +1,13 @@
+# Local secrets
+.env
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
