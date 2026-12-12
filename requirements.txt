@@ -3,3 +3,7 @@ langchain-openai
 langchain-anthropic
 dotenv
 streamlit
+langchain-ollama
+langchain-groq
+langgraph
+langchain-community
